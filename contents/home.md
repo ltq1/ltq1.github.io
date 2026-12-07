@@ -2,15 +2,15 @@
 
 [![senli1073](https://img.shields.io/badge/senli1073-github-blue?logo=github)](https://github.com/senli1073)
 
-He is currently a Fellow in the Department of Earth and Planetary Sciences (EPS) at Harvard University.
+He is currently a master's student specializing in magnetic resonance imaging in the Medical Technology Department of Peking University.
 
 #### Contact
 
-Email: user[at]fas.harvard.edu
+Email: 2611210701@stu.pku.edu.cn
 
 #### Education
-M.E., Computer Science and Technology, China University of Mining and Technology, 2022—2025.\
-B.E., Data Science and Big Data Technology, China University of Mining and Technology, 2018—2022.
+M.M., Medical Technology, Peking University, 2026—2029.\
+B.E., Navigation Engineering, Guilin University of Electronic Technology, 2022—2026.
 
 #### Research Interests
-Machine Learning for Seismology; Foundation Model; Observational Seismology; Microseismic Monitoring
+Embedded system; FPGA; Medical imaging; Magnetic resonance sequence
